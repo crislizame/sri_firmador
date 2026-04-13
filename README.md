@@ -1,4 +1,4 @@
-# sri-firmador-clean
+# sri-firmador
 
 Proyecto Maven desde cero para firmar un XML con un certificado `.p12` usando Apache Santuario.
 
